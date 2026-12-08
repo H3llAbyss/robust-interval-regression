@@ -1,0 +1,15 @@
+# Python virtual environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Intermediate results of the anomaly experiment (--resume, --quick)
+.cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
